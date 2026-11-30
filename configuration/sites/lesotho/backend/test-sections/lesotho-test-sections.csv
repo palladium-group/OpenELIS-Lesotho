@@ -1,0 +1,27 @@
+testSectionName,description,isActive,sortOrder,isExternal,domain,localization:en,source
+user,Indicates user will chose test section,N,2147483647,N,,user,installer baseline; deactivated for Lesotho startup
+Molecular Biology,Biologie Moleculaire,N,50,N,,Molecular Biology,installer baseline; deactivated for Lesotho startup
+EID,Virologie_EID,N,2147483647,N,,EID,installer baseline; deactivated for Lesotho startup
+VL,Virologie_VL,N,2147483647,N,,VL,installer baseline; deactivated for Lesotho startup
+Parasitology,Parasitology logbook,N,2147483647,N,,Parasitology,installer baseline; deactivated for Lesotho startup
+ECBU,ECBU logbook,N,2147483647,N,,ECBU,installer baseline; deactivated for Lesotho startup
+Biochemistry,Chem logbook,N,10,N,,Biochemistry,installer baseline; deactivated for Lesotho startup
+Hematology,Hematology logbook,N,20,N,,Hematology,installer baseline; deactivated for Lesotho startup
+Immunology,Immuno-Serology logbook,N,40,N,,Immunology,installer baseline; deactivated for Lesotho startup
+VCT,VCT logbook,N,2147483647,N,,VCT,installer baseline; deactivated for Lesotho startup
+Bacteria,Bacteria logbook,N,2147483647,N,,Bacteria,installer baseline; deactivated for Lesotho startup
+Mycobacteriology,Mycobacteriology,N,2147483647,N,,Mycobacteriology,installer baseline; deactivated for Lesotho startup
+Serology-Immunology,Serology-Immunology test section,N,30,N,,Serology-Immunology,installer baseline; deactivated for Lesotho startup
+Hemto-Immunology,Hemto-Immunology test section,N,2147483647,N,,Hemto-Immunology,installer baseline; deactivated for Lesotho startup
+Serology,Serology Department,N,2147483647,N,,Serology,installer baseline; deactivated for Lesotho startup
+Virologie,Virologie,N,2147483647,N,,Virologie,installer baseline; deactivated for Lesotho startup
+Pathology,Pathology Department,N,,N,CLINICAL,Pathology,migration baseline; deactivated for Lesotho startup
+Immunohistochemistry,Immunohistochemistry Department,N,,N,CLINICAL,Immunohistochemistry,migration baseline; deactivated for Lesotho startup
+Microbiology,Microbiology laboratory section,Y,1,N,CLINICAL,Microbiology,Lesotho workbook: Start here
+Clinical Chemistry,Clinical Chemistry laboratory section,Y,2,N,CLINICAL,Clinical Chemistry,Lesotho workbook: Start here
+Cytology,Cytology laboratory section,Y,3,N,CLINICAL,Cytology,Lesotho workbook: Start here
+Haematology,Haematology laboratory section,Y,4,N,CLINICAL,Haematology,Lesotho workbook: Start here
+Histology,Histology laboratory section,Y,5,N,CLINICAL,Histology,Lesotho workbook: Start here
+Molecular,Molecular laboratory section,Y,6,N,CLINICAL,Molecular,Lesotho workbook: Start here
+PCR,PCR laboratory section,Y,7,N,CLINICAL,PCR,Lesotho workbook: Start here
+TB,TB laboratory section,Y,8,N,CLINICAL,TB,Lesotho workbook: Start here

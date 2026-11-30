@@ -256,6 +256,40 @@ class DevStackContractTest(unittest.TestCase):
         self.assertRegex(environment["ANALYZER_SUBNET_PREFIX"], r"^10\.(?:[6-9][0-9]|1[0-9]{2}|2[01][0-9]|22[0-3])$")
         self.assertEqual(environment["OE_UAT_SCENARIOS_ENABLED"], "true")
 
+    def test_repo_relative_startup_catalog_is_resolved_for_compose(self):
+        context = self.dev_stack.make_context(REPO_ROOT)
+        relative = "configuration/sites/lesotho/backend"
+
+        with patch.dict(self.dev_stack.os.environ, {}, clear=True), patch.object(
+            self.dev_stack, "read_dotenv", return_value={"DEV_STACK_STARTUP_CATALOG_DIR": relative}
+        ):
+            environment = self.dev_stack.build_environment(context)
+
+        self.assertEqual(
+            environment["DEV_STACK_STARTUP_CATALOG_DIR"],
+            str((REPO_ROOT / relative).resolve()),
+        )
+
+    def test_missing_startup_catalog_is_rejected_before_compose(self):
+        context = self.dev_stack.make_context(REPO_ROOT)
+
+        with patch.dict(self.dev_stack.os.environ, {}, clear=True), patch.object(
+            self.dev_stack,
+            "read_dotenv",
+            return_value={"DEV_STACK_STARTUP_CATALOG_DIR": "configuration/sites/missing/backend"},
+        ), self.assertRaisesRegex(RuntimeError, "DEV_STACK_STARTUP_CATALOG_DIR"):
+            self.dev_stack.build_environment(context)
+
+    def test_compose_mounts_the_selected_startup_catalog(self):
+        compose = (
+            REPO_ROOT / "projects" / "analyzer-harness" / "docker-compose.dev.yml"
+        ).read_text(encoding="utf-8")
+
+        self.assertIn(
+            "${DEV_STACK_STARTUP_CATALOG_DIR:-./dictionary}:/dictionary:ro",
+            compose,
+        )
+
     def test_explicit_uat_scenario_setting_overrides_isolated_default(self):
         context = self.dev_stack.make_context(REPO_ROOT)
 

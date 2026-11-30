@@ -1,0 +1,4 @@
+category,dictEntry,localAbbreviation,isActive,sortOrder,loincCode,displayKey,localization:en,environment,clinicalApproval,importStatus
+Lesotho Demo Results,DEMO - Option A,DEMO1,Y,1,,,DEMO - Option A,DEMO ONLY,NOT CLINICALLY VALIDATED,APPROVED FOR NON-CLINICAL DEMO ONLY
+Lesotho Demo Results,DEMO - Option B,DEMO2,Y,2,,,DEMO - Option B,DEMO ONLY,NOT CLINICALLY VALIDATED,APPROVED FOR NON-CLINICAL DEMO ONLY
+Lesotho Demo Results,DEMO - Inconclusive,DEMO3,Y,3,,,DEMO - Inconclusive,DEMO ONLY,NOT CLINICALLY VALIDATED,APPROVED FOR NON-CLINICAL DEMO ONLY

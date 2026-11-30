@@ -25,6 +25,23 @@ Each domain has its own subdirectory:
 
 ## Docker Volume Mapping
 
+The supported interactive development launcher uses a named configuration
+volume rather than bind-mounting this entire example tree. To seed a clean
+development stack from a repository-owned catalog, set this in `.env`:
+
+```properties
+DEV_STACK_STARTUP_CATALOG_DIR=configuration/sites/lesotho/backend
+```
+
+The path may be repository-relative or absolute. `scripts/dev-stack up` copies
+that directory into the worktree-scoped configuration volume before OpenELIS
+starts. Ordinary down/up cycles and Catalog Import uploads preserve the volume;
+`scripts/dev-stack down --volumes --yes` removes it, and the next startup seeds
+the selected catalog again.
+
+The Compose mapping below applies to the published deployment files, not to
+`scripts/dev-stack`.
+
 The `configuration` directory is mapped to the container at
 `/var/lib/openelis-global/configuration` via:
 

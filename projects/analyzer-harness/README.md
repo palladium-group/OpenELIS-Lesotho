@@ -48,6 +48,13 @@ volume, such as a Catalog Import upload, is not overwritten on restart.
   using `scripts/dev-stack down --volumes --yes`.
 - Other OE2 deployments do not mount the harness files.
 
+Local development can replace the analyzer dictionary with a repository-owned
+site catalog by setting `DEV_STACK_STARTUP_CATALOG_DIR` in `.env`. Relative
+paths are resolved from the repository root. This changes only the files copied
+into a clean worktree configuration volume; it does not introduce a
+country-specific application code path. The Lesotho checkout uses
+`configuration/sites/lesotho/backend`.
+
 The registered Playwright tests read the startup catalog and fail visibly when a
 shipped profile cannot resolve its intended clinical test. The seeder does not
 select or confirm those mappings for CI.

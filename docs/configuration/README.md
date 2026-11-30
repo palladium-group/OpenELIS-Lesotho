@@ -10,6 +10,14 @@ Verify fresh installation, reload, and upgrade behavior when moving a catalog.
 
 ## Available Configurations
 
+### [Units of measure configuration](units-of-measure-configuration.md)
+
+Configure units before tests that reference them are loaded.
+
+- **Location:** `configuration/backend/units-of-measure/`
+- **Format:** CSV
+- **Features:** Repeatable name-based identity, optional local and UCUM codes
+
 ### [Roles Configuration](roles-configuration.md)
 
 Configure user roles with hierarchical relationships, permissions, and display

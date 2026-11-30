@@ -1,7 +1,7 @@
 services:
   harness-catalog-init:
     volumes:
-      - ./dictionary:/dictionary:ro
+      - ${DEV_STACK_STARTUP_CATALOG_DIR:-./dictionary}:/dictionary:ro
 
   certs:
     image: ${DEV_STACK_CERTS_IMAGE:-itechuw/openelis-global-2-certs:develop}

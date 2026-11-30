@@ -1,0 +1,29 @@
+description,localAbbreviation,domain,isActive,sortOrder,loinc,localization:en,formWording,workflow,reviewNote
+Actual type will be selected by user,Variable,H,N,2147483647,,Actual type will be selected by user,,,installer baseline; deactivated for Lesotho startup
+Plasma,Plasma,H,N,20,,Plasma,,,installer baseline; deactivated for Lesotho startup
+Serum,Serum,H,N,10,,Serum,,,installer baseline; deactivated for Lesotho startup
+Whole Blood,Whole Bld,H,N,50,,Whole Blood,,,installer baseline; deactivated for Lesotho startup
+Urines,Urines,H,N,30,,Urines,,,installer baseline; deactivated for Lesotho startup
+Dry Tube,Dry,H,N,2147483647,,Dry Tube,,,installer baseline; deactivated for Lesotho startup
+EDTA Tube,EDTA,H,N,2147483647,,EDTA Tube,,,installer baseline; deactivated for Lesotho startup
+DBS,DBS,H,N,2147483647,,DBS,,,installer baseline; deactivated for Lesotho startup
+Respiratory Swab,Resp Swab,CLINICAL,N,,,Respiratory Swab,,,migration baseline; deactivated for Lesotho startup
+Fluid,Fluid,CLINICAL,N,,,Fluid,,,migration baseline; deactivated for Lesotho startup
+Histopathology specimen,HPS,CLINICAL,N,,,Histopathology specimen,,,migration baseline; deactivated for Lesotho startup
+Immunohistochemistry specimen,IMMUNO,CLINICAL,N,,,Immunohistochemistry specimen,,,migration baseline; deactivated for Lesotho startup
+Tissue antemortem,TAM,CLINICAL,N,,,Tissue antemortem,,,migration baseline; deactivated for Lesotho startup
+Tissue post mortem,TMP,CLINICAL,N,,,Tissue post mortem,,,migration baseline; deactivated for Lesotho startup
+Blood,BLD,H,Y,1,,Blood,Blood; whole blood; serum; plasma require local distinction,"Clinical chemistry, haematology, serology, viral load",Confirm precise sample type per assay
+Urine,URN,H,Y,2,,Urine,Urine; timed 24-hour urine,"Chemistry, microbiology, cytology",24-hour collection may need distinct specimen workflow
+CSF,CSF,H,Y,3,,CSF,CSF,"Chemistry, microbiology, TB",Confirm assay-specific acceptance
+Body fluid,BFL,H,Y,4,,Body fluid,Other body fluids / effusion / SF,"Microbiology, cytology",Confirm fluid subtypes and collection site
+Stool,STL,H,Y,5,,Stool,Stool,Microbiology,
+Swab,SWB,H,Y,6,,Swab,Swabs; HVS,Microbiology,Record anatomical site and swab type
+Sputum,SPT,H,Y,7,,Sputum,Sputum,"TB, cytology",
+DBS,DBS,H,Y,8,,DBS,Dried blood spot,"Infant HIV PCR, HIV viral load",Confirm platform acceptance
+Semen,SEM,H,Y,9,,Semen,Semen,Microbiology,
+Skin scraping,SKN,H,Y,10,,Skin scraping,Fungal scraping,Microbiology,
+Cervical specimen,CVX,H,Y,11,,Cervical specimen,"Cervical, vault, endobrush, endopap",Cytology,"These are specimen choices, not separate tests by default"
+Aspirate / FNA,FNA,H,Y,12,,Aspirate / FNA,Aspirate; FNA location,Cytology,Store anatomical site
+Tissue,TIS,H,Y,13,,Tissue,"Biopsy, curettings, surgical resection",Histopathology,The long histology site list is specimen/site metadata
+Other,OTH,H,Y,14,,Other,Other (specify),Various,Keep free text or controlled specimen choices by workflow
